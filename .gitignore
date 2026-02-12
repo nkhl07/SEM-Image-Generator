@@ -1,0 +1,13 @@
+# Reference images (large TIFs, not for repo)
+refrence_images/
+
+# Generated outputs
+synthetic_dataset/
+validation_comparison.png
+intensity_histograms.png
+patch_comparison.png
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
